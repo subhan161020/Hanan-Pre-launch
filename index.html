@@ -1026,6 +1026,32 @@ body{font-size:clamp(15.5px,0.93rem + 0.12vw,17px)}
 }
 .detail-art{display:block;width:100%;height:auto}
 
+/* THOUGHTFUL DETAILS — PHOTO CARDS (28 Nov 2026)
+   Matches the Shopify homepage: one photo per card, with the title and
+   caption printed in the photo. Phones get a swipeable row. */
+.detail-media{position:relative}
+.detail--photo .detail-art{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.detail-badge{
+  position:absolute;top:calc(6% + 8px);right:calc(6% + 8px);z-index:1;
+  font-family:var(--sans);font-size:.7rem;font-weight:400;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--mocha);background:var(--brand-ivory);border:1px solid var(--gold-lt);
+  padding:.55em 1em .5em;line-height:1
+}
+@media(max-width:767px){
+  .details{
+    display:flex;gap:12px;justify-items:normal;align-items:stretch;
+    overflow-x:auto;overscroll-behavior-x:contain;
+    scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+    margin-inline:calc(-1 * var(--pad-safe));padding-inline:var(--pad-safe);
+    scroll-padding-inline:var(--pad-safe)
+  }
+  .details::-webkit-scrollbar{display:none}
+  .details .detail--photo{flex:0 0 80vw;max-width:none;scroll-snap-align:start}
+  .detail-badge{font-size:.75rem;letter-spacing:.08em;padding:.4em .55em .35em;top:calc(6% + 6px);right:calc(6% + 6px)}
+  .feature-art .details{margin-top:20px}
+  .feature-art .art-foot{margin-top:22px}
+}
+
 .art-foot{margin-top:clamp(40px,5vw,68px)}
 .spark{width:22px;height:22px;fill:var(--champagne-gold);display:block;margin:0 auto 1.4rem}
 .art-close{
@@ -1309,45 +1335,30 @@ body{font-size:clamp(15.5px,0.93rem + 0.12vw,17px)}
       </div>
 
       <div class="details rv">
-        <article class="detail">
-          <div class="detail-head">
-            <div class="detail-crest">
-              <i></i><svg class="spark-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.7 6.4 4.9 10.6 12 12-7.1 1.4-11.3 5.6-12 12-.7-6.4-4.9-10.6-12-12C7.1 10.6 11.3 6.4 12 0z"/></svg><span class="detail-no">01</span><svg class="spark-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.7 6.4 4.9 10.6 12 12-7.1 1.4-11.3 5.6-12 12-.7-6.4-4.9-10.6-12-12C7.1 10.6 11.3 6.4 12 0z"/></svg><i></i>
-            </div>
-            <h3>Button opening</h3>
-            <p>A carefully placed press button opening at the top of the abaya allows easy breastfeeding access, while the rest of the abaya remains fully closed for complete coverage.</p>
+        <article class="detail detail--photo">
+          <div class="detail-media">
+            <img class="detail-art" src="https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.38.53.jpg?v=1795625094&amp;width=800" srcset="https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.38.53.jpg?v=1795625094&amp;width=400 400w, https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.38.53.jpg?v=1795625094&amp;width=600 600w, https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.38.53.jpg?v=1795625094&amp;width=800 800w, https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.38.53.jpg?v=1795625094&amp;width=1080 1080w"
+                 sizes="(min-width: 900px) 30vw, 80vw" width="1080" height="1080"
+                 loading="lazy" decoding="async" alt="Close-up of the abaya neckline showing the press-button opening, with 4 press buttons from the top to below the chest.">
           </div>
-          <img class="detail-art" src="Middle_Button_aligned.webp" width="1024" height="1031"
-               loading="lazy" decoding="async" alt="Illustration of the abaya showing a press button opening at the top of the neck, around a quarter of the way down below the chest.">
         </article>
-        <article class="detail">
-          <div class="detail-head">
-            <div class="detail-crest">
-              <i></i><svg class="spark-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.7 6.4 4.9 10.6 12 12-7.1 1.4-11.3 5.6-12 12-.7-6.4-4.9-10.6-12-12C7.1 10.6 11.3 6.4 12 0z"/></svg><span class="detail-no">02</span><svg class="spark-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.7 6.4 4.9 10.6 12 12-7.1 1.4-11.3 5.6-12 12-.7-6.4-4.9-10.6-12-12C7.1 10.6 11.3 6.4 12 0z"/></svg><i></i>
-            </div>
-            <h3>Zip fastening</h3>
-            <p>A discreet zip fastening at the top provides quick and convenient nursing access, thoughtfully incorporated into the design while maintaining the abaya&rsquo;s elegant silhouette.</p>
+        <article class="detail detail--photo">
+          <div class="detail-media">
+            <img class="detail-art" src="https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52_1.jpg?v=1795625026&amp;width=800" srcset="https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52_1.jpg?v=1795625026&amp;width=400 400w, https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52_1.jpg?v=1795625026&amp;width=600 600w, https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52_1.jpg?v=1795625026&amp;width=800 800w, https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52_1.jpg?v=1795625026&amp;width=1080 1080w"
+                 sizes="(min-width: 900px) 30vw, 80vw" width="1080" height="1080"
+                 loading="lazy" decoding="async" alt="Close-up of the abaya neckline showing the invisible centre zip, from the top to below the chest.">
           </div>
-          <img class="detail-art" src="Middle_Zip_aligned.webp" width="1024" height="1031"
-               loading="lazy" decoding="async" alt="Illustration of the abaya showing a zip running down the centre of the neck, around a quarter of the way down below the chest.">
         </article>
-        <article class="detail">
-          <div class="detail-head">
-            <div class="detail-crest">
-              <i></i><svg class="spark-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.7 6.4 4.9 10.6 12 12-7.1 1.4-11.3 5.6-12 12-.7-6.4-4.9-10.6-12-12C7.1 10.6 11.3 6.4 12 0z"/></svg><span class="detail-no">03</span><svg class="spark-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.7 6.4 4.9 10.6 12 12-7.1 1.4-11.3 5.6-12 12-.7-6.4-4.9-10.6-12-12C7.1 10.6 11.3 6.4 12 0z"/></svg><i></i>
-            </div>
-            <h3>Side chest seams zips</h3>
-            <p>Subtle openings incorporated into the chest seams on both sides provide easy access for breastfeeding, while keeping the rest of the abaya beautifully closed and modest.</p>
+        <article class="detail detail--photo">
+          <div class="detail-media"><span class="detail-badge">Coming soon</span>
+            <img class="detail-art" src="https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52.jpg?v=1795625087&amp;width=800" srcset="https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52.jpg?v=1795625087&amp;width=400 400w, https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52.jpg?v=1795625087&amp;width=600 600w, https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52.jpg?v=1795625087&amp;width=800 800w, https://cdn.shopify.com/s/files/1/1085/8597/6139/files/WhatsApp_Image_2026-11-25_at_16.30.52.jpg?v=1795625087&amp;width=1080 1080w"
+                 sizes="(min-width: 900px) 30vw, 80vw" width="1080" height="1080"
+                 loading="lazy" decoding="async" alt="Close-up of the abaya chest showing two invisible zips set into the chest seams, one partly open.">
           </div>
-          <img class="detail-art" src="Side_Zip_aligned.webp" width="1024" height="1031"
-               loading="lazy" decoding="async" alt="Illustration of the abaya showing concealed zips set into the chest seams on either side of the chest.">
         </article>
       </div>
 
       <div class="center rv art-foot">
-        <svg class="spark" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 0c.7 6.4 4.9 10.6 12 12-7.1 1.4-11.3 5.6-12 12-.7-6.4-4.9-10.6-12-12C7.1 10.6 11.3 6.4 12 0z"/>
-        </svg>
         <p class="art-close"><span>Elegance in every detail</span></p>
         <a class="btn" href="#/" data-goto="waitlist" style="margin-top:2.6rem">Join the waitlist</a>
       </div>
