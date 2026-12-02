@@ -9,6 +9,7 @@ This branch (`social-assets`) holds the photos and brand files used to make HANA
 - `brand/logo-full-transparent.png` is the calligraphy, wordmark and tagline on a transparent background, with the empty margins trimmed.
 - `brand/logo-mark-transparent.png` is the calligraphy inside its circle, on a transparent background.
 - `brand/palette.jpg` is the brand colour palette.
+- `instagram/context.md` is a snapshot of what's already on @hanan.tmodesty (posts, captions, visual and caption style, what's performing), with images of the posts. Read it before planning new posts.
 - `templates/launch-video/` holds the HTML scenes and render script used for the public launch video (Mon 7 Dec 2026), as a style reference. To render it, run `npm install @fontsource/cormorant @fontsource/jost` in that folder, then `python3 render.py full`.
 
 ## Products
