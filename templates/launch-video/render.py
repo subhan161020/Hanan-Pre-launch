@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.abspath(__file__))
 FPS = 30
 SCENES = ["s1", "s2", "s3", "s4", "sp", "s5"]
-CHECK = {"sp": [1.45]}
+CHECK = {"s1": [2.6], "s2": [2.8], "s3": [3.6], "s4": [3.0], "sp": [3.0], "s5": [3.6]}
 ENC = ["-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS)]
 
 

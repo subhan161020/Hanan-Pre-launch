@@ -19,13 +19,24 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: 1080px; height: 1920px; overflow: hidden; }
 body {
-  background: radial-gradient(ellipse 90% 70% at 50% 45%, var(--ivory) 0%, var(--ivory) 55%, var(--cream) 100%);
+  background: #EFE6DA;
   font-family: Jost, sans-serif; color: var(--charcoal);
   -webkit-font-smoothing: antialiased;
 }
-/* static inset frame, identical in every scene so cuts are seamless */
-.frame { position: absolute; inset: 56px; border: 1.5px solid rgba(171,122,55,.38); pointer-events: none; }
-.frame::after { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(171,122,55,.18); }
+.silk { position: absolute; inset: 0; overflow: hidden; }
+.silk::before { content: ""; position: absolute; inset: -20%; background:
+  linear-gradient(118deg, #EBE1D3 0%, #F7F0E7 16%, #E8DCCB 29%, #FAF5EE 43%, #EADFCF 57%, #F6EFE5 70%, #E6D9C7 84%, #F4EBDF 100%);
+  filter: blur(26px); }
+.silk::after { content: ""; position: absolute; inset: 0; background:
+  radial-gradient(ellipse 60% 40% at 30% 30%, rgba(255,255,255,.55), transparent 70%),
+  radial-gradient(ellipse 50% 35% at 75% 70%, rgba(255,255,255,.45), transparent 70%),
+  radial-gradient(ellipse 120% 90% at 50% 50%, transparent 60%, rgba(160,130,95,.16) 100%); }
+.deco { position: absolute; pointer-events: none; }
+.masthead { position: absolute; top: 72px; left: 0; right: 0; text-align: center; }
+.masthead .leaf { width: 46px; display: block; margin: 0 auto 10px; }
+.masthead .word { font-family: Cormorant; font-weight: 500; font-size: 58px; letter-spacing: .38em; padding-left: .38em; color: var(--mocha); line-height: 1; }
+.footer { position: absolute; bottom: 92px; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 28px; font-family: Jost; font-weight: 500; font-size: 24px; letter-spacing: .42em; color: var(--mocha); }
+.footer i { display: block; width: 120px; height: 1.5px; background: rgba(171,122,55,.55); }
 
 .scene { position: absolute; inset: 0; display: none; }
 .scene.on { display: block; }
@@ -92,25 +103,33 @@ body {
 #s4 .foot { top: 1420px; font-family: Cormorant; font-style: italic; font-size: 56px; color: var(--gold); animation: fadeIn .7s 1.6s both; }
 
 /* ---------- SP: sneak peek ---------- */
-#sp .eyebrow { position: absolute; top: 215px; left: 0; right: 0; text-align: center; animation: fadeIn .6s .05s both; }
-#sp .photo { position: absolute; left: 175px; top: 290px; width: 730px; height: 975px; overflow: hidden; background: var(--cream); box-shadow: 0 30px 60px -30px rgba(90,70,49,.45); animation: fadeIn .45s both; }
+#sp .eyebrow { position: absolute; top: 232px; left: 0; right: 0; text-align: center; animation: fadeIn .6s .05s both; }
+#sp .photo { position: absolute; left: 175px; top: 300px; width: 730px; height: 975px; overflow: hidden; background: var(--cream); box-shadow: 0 30px 60px -30px rgba(90,70,49,.45); animation: fadeIn .45s both; }
 #sp .photo::after { content: ""; position: absolute; inset: 16px; border: 1.5px solid rgba(248,245,240,.75); pointer-events: none; z-index: 5; }
 #sp .ph { position: absolute; inset: 0; opacity: 0; }
 #sp .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
-#sp .cap { position: absolute; left: 0; right: 0; top: 1300px; text-align: center; opacity: 0; }
+#sp .cap { position: absolute; left: 0; right: 0; top: 1310px; text-align: center; opacity: 0; }
 #sp .cap .n { font-family: Cormorant; font-weight: 500; font-size: 76px; color: var(--mocha); line-height: 1; }
 #sp .cap .n i { font-style: italic; color: var(--gold); font-weight: 400; }
 #sp .cap .c { font-family: Jost; font-weight: 500; font-size: 26px; letter-spacing: .36em; padding-left: .36em; color: var(--taupe); margin-top: 22px; }
 
 /* ---------- S5: CTA ---------- */
-#s5 .logo { position: absolute; left: 180px; top: 250px; width: 720px; animation: markIn 1.1s cubic-bezier(.2,.7,.2,1) both; }
-#s5 .open { top: 1125px; font-family: Cormorant; font-style: italic; font-size: 82px; color: var(--mocha); animation: fadeUp .8s .6s cubic-bezier(.2,.7,.2,1) both; }
-#s5 .btn { position: absolute; left: 50%; top: 1262px; transform: translateX(-50%); background: var(--gold); color: var(--ivory); font-family: Jost; font-weight: 500; font-size: 34px; letter-spacing: .3em; padding: 34px 64px 34px calc(64px + .3em); white-space: nowrap; animation: fadeIn .7s 1.0s both; }
-#s5 .url { top: 1410px; font-family: Jost; font-weight: 400; font-size: 42px; letter-spacing: .08em; color: var(--charcoal); animation: fadeIn .7s 1.3s both; }
+#s5 .logo { position: absolute; left: 340px; top: 330px; width: 400px; animation: markIn 1.1s cubic-bezier(.2,.7,.2,1) both; }
+#s5 .open { top: 830px; font-family: Cormorant; font-style: italic; font-size: 82px; color: var(--mocha); animation: fadeUp .8s .6s cubic-bezier(.2,.7,.2,1) both; }
+#s5 .btn { position: absolute; left: 50%; top: 975px; transform: translateX(-50%); background: var(--gold); color: var(--ivory); font-family: Jost; font-weight: 500; font-size: 34px; letter-spacing: .3em; padding: 34px 64px 34px calc(64px + .3em); white-space: nowrap; animation: fadeIn .7s 1.0s both; }
+#s5 .url { top: 1125px; font-family: Jost; font-weight: 400; font-size: 42px; letter-spacing: .08em; color: var(--charcoal); animation: fadeIn .7s 1.3s both; }
 </style>
 </head>
 <body>
-<div class="frame"></div>
+<div class="silk"></div>
+<svg class="deco" id="bbTL" style="left:-20px;top:-30px" width="420" height="440"></svg>
+<svg class="deco" id="bbBR" style="right:-30px;bottom:-20px;transform:rotate(180deg)" width="440" height="460"></svg>
+<div class="masthead">
+  <svg class="leaf" viewBox="0 0 46 40" fill="none" stroke="#AB7A37" stroke-width="1.6" stroke-linecap="round"><path d="M23 38V8"/><path d="M23 8c-6 4-8 10-6 16 4-2 7-7 6-16z"/><path d="M23 8c6 4 8 10 6 16-4-2-7-7-6-16z"/><path d="M23 30c-8-1-13-6-14-12 6 0 11 4 14 12zM23 30c8-1 13-6 14-12-6 0-11 4-14 12z"/></svg>
+  <div class="word">HANAN</div>
+</div>
+<div class="footer"><i></i>TIMELESS MODESTY<i></i></div>
+
 
 <!-- S1 -->
 <div class="scene" id="s1" data-dur="3.6">
@@ -207,7 +226,7 @@ body {
 <!-- S5 -->
 <div class="scene" id="s5" data-dur="4.0" data-noout="1">
   <div class="wrap">
-    <img class="logo" src="../../brand/logo-full-transparent.png">
+    <img class="logo" src="../../brand/logo-calligraphy-transparent.png">
     <div class="center open">Now open to everyone</div>
     <div class="btn">SHOP NOW</div>
     <div class="center url">hanantmodesty.co.uk</div>
@@ -215,6 +234,25 @@ body {
 </div>
 
 <script>
+(function(){
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  function sprig(svg, ox, oy, len, ang, depth){
+    const ns='http://www.w3.org/2000/svg';
+    const ex = ox + Math.cos(ang)*len, ey = oy + Math.sin(ang)*len;
+    const cx = ox + Math.cos(ang+0.25)*len*0.5, cy = oy + Math.sin(ang+0.25)*len*0.5;
+    const p=document.createElementNS(ns,'path');
+    p.setAttribute('d',`M${ox} ${oy} Q${cx} ${cy} ${ex} ${ey}`);
+    p.setAttribute('stroke', depth>1 ? '#A9A58C' : '#B9B49C'); p.setAttribute('stroke-width', depth>1?2.2:1.3);
+    p.setAttribute('fill','none'); p.setAttribute('opacity','.85'); svg.appendChild(p);
+    if (depth>0){ const n = depth>1?4:3; for(let i=0;i<n;i++){ sprig(svg, ex, ey, len*(0.45+rnd()*0.25), ang+(rnd()-0.5)*1.5, depth-1); } }
+    else { for(let k=0;k<4;k++){ const c=document.createElementNS(ns,'circle'); const r=3.2+rnd()*3.2;
+      c.setAttribute('cx', ex+(rnd()-0.5)*9); c.setAttribute('cy', ey+(rnd()-0.5)*9); c.setAttribute('r', r);
+      c.setAttribute('fill', rnd()>0.3 ? '#FFFDF8' : '#F3EBDD'); c.setAttribute('stroke','rgba(160,140,110,.35)'); c.setAttribute('stroke-width','0.8'); svg.appendChild(c); } }
+  }
+  const tl=document.getElementById('bbTL'); sprig(tl, 10, 20, 150, 0.75, 2); sprig(tl, 0, 90, 130, 0.35, 2); sprig(tl, 60, 0, 120, 1.15, 2); sprig(tl, 20, 40, 175, 0.55, 2); sprig(tl, 30, 10, 140, 0.95, 2);
+  const br=document.getElementById('bbBR'); seed=21; sprig(br, 10, 20, 160, 0.7, 2); sprig(br, 0, 100, 130, 0.3, 2); sprig(br, 70, 0, 125, 1.2, 2); sprig(br, 20, 40, 180, 0.5, 2); sprig(br, 30, 10, 145, 0.95, 2);
+})();
+
 // Show one scene, add an end fade to its wrapper, and expose a frame clock.
 window.setup = (id) => {
   const s = document.getElementById(id);

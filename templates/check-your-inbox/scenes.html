@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: Cormorant; font-weight: 400; font-style: normal; src: url(node_modules/@fontsource/cormorant/files/cormorant-latin-400-normal.woff2); }
+@font-face { font-family: Cormorant; font-weight: 500; font-style: normal; src: url(node_modules/@fontsource/cormorant/files/cormorant-latin-500-normal.woff2); }
+@font-face { font-family: Cormorant; font-weight: 400; font-style: italic; src: url(node_modules/@fontsource/cormorant/files/cormorant-latin-400-italic.woff2); }
+@font-face { font-family: Cormorant; font-weight: 500; font-style: italic; src: url(node_modules/@fontsource/cormorant/files/cormorant-latin-500-italic.woff2); }
+@font-face { font-family: Jost; font-weight: 300; src: url(node_modules/@fontsource/jost/files/jost-latin-300-normal.woff2); }
+@font-face { font-family: Jost; font-weight: 400; src: url(node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2); }
+@font-face { font-family: Jost; font-weight: 500; src: url(node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2); }
+
+:root { --gold: #AB7A37; --champagne: #C9A063; --taupe: #A18F7A; --ivory: #F8F5F0; --cream: #F2EDE5; --mocha: #5A4631; --charcoal: #2C2A28; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; }
+body { background: #EFE6DA; font-family: Jost, sans-serif; color: var(--charcoal); -webkit-font-smoothing: antialiased; }
+.silk { position: absolute; inset: 0; overflow: hidden; }
+.silk::before { content: ""; position: absolute; inset: -20%; background:
+  linear-gradient(118deg, #EBE1D3 0%, #F7F0E7 16%, #E8DCCB 29%, #FAF5EE 43%, #EADFCF 57%, #F6EFE5 70%, #E6D9C7 84%, #F4EBDF 100%);
+  filter: blur(26px); }
+.silk::after { content: ""; position: absolute; inset: 0; background:
+  radial-gradient(ellipse 60% 40% at 30% 30%, rgba(255,255,255,.55), transparent 70%),
+  radial-gradient(ellipse 50% 35% at 75% 70%, rgba(255,255,255,.45), transparent 70%),
+  radial-gradient(ellipse 120% 90% at 50% 50%, transparent 60%, rgba(160,130,95,.16) 100%); }
+.deco { position: absolute; pointer-events: none; }
+.masthead { position: absolute; top: 72px; left: 0; right: 0; text-align: center; }
+.masthead .leaf { width: 46px; display: block; margin: 0 auto 10px; }
+.masthead .word { font-family: Cormorant; font-weight: 500; font-size: 58px; letter-spacing: .38em; padding-left: .38em; color: var(--mocha); line-height: 1; }
+.footer { position: absolute; bottom: 92px; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 28px; font-family: Jost; font-weight: 500; font-size: 24px; letter-spacing: .42em; color: var(--mocha); }
+.footer i { display: block; width: 120px; height: 1.5px; background: rgba(171,122,55,.55); }
+.scene { position: absolute; inset: 0; display: none; }
+.scene.on { display: block; }
+.center { position: absolute; left: 0; right: 0; text-align: center; }
+.eyebrow { font-family: Jost; font-weight: 500; font-size: 30px; letter-spacing: .42em; color: var(--gold); text-transform: uppercase; padding-left: .42em; }
+.rule { width: 120px; height: 1.5px; background: var(--champagne); margin: 0 auto; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(36px); } to { opacity: 1; transform: none; } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadeOut { from { opacity: 1; } to { opacity: 0; } }
+@keyframes markIn { from { opacity: 0; transform: scale(.9); filter: blur(6px); } to { opacity: 1; transform: scale(1); filter: blur(0); } }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes phoneIn { from { opacity: 0; transform: translateY(60px); } to { opacity: 1; transform: none; } }
+
+/* step header used in scenes 2 and 3 */
+.step .eyebrow { position: absolute; top: 255px; left: 0; right: 0; text-align: center; animation: fadeIn .6s .05s both; }
+.step .h { top: 310px; font-family: Cormorant; font-weight: 500; font-size: 84px; line-height: 1.02; color: var(--mocha); animation: fadeUp .8s .15s cubic-bezier(.2,.7,.2,1) both; }
+.step .sub { top: 406px; font-family: Cormorant; font-style: italic; font-size: 50px; color: var(--gold); animation: fadeIn .7s .5s both; }
+
+/* phone */
+.phone { position: absolute; left: 280px; top: 500px; width: 520px; height: 1030px; border-radius: 66px; background: #2C2A28; padding: 16px; box-shadow: 0 50px 90px -40px rgba(44,42,40,.55), inset 0 0 0 2px #4a4642; animation: phoneIn .8s .3s cubic-bezier(.2,.7,.2,1) both; }
+.screen { position: relative; width: 488px; height: 998px; border-radius: 52px; overflow: hidden; background: #F8F5F0; }
+.notch { position: absolute; top: 14px; left: 50%; width: 124px; height: 34px; margin-left: -62px; border-radius: 20px; background: #1d1c1b; z-index: 20; }
+.layer { position: absolute; left: 0; top: 0; width: 488px; }
+.layer img { display: block; width: 488px; }
+
+/* ---------- S1 ---------- */
+#s1 .env { position: absolute; left: 400px; top: 430px; width: 280px; animation: markIn 1.1s cubic-bezier(.2,.7,.2,1) both; }
+#s1 .q { top: 790px; font-size: 27px; letter-spacing: .3em; padding-left: .3em; animation: fadeIn .6s .5s both; }
+#s1 .big { top: 850px; font-family: Cormorant; font-weight: 500; font-size: 132px; line-height: 1.02; color: var(--mocha); animation: fadeUp .9s .7s cubic-bezier(.2,.7,.2,1) both; }
+#s1 .it { top: 1140px; font-family: Cormorant; font-style: italic; font-size: 64px; line-height: 1.15; color: var(--gold); animation: fadeUp .9s 1.05s cubic-bezier(.2,.7,.2,1) both; }
+#s1 .r { top: 1240px; animation: fadeIn .6s 1.5s both; }
+#s1 .r .rule { animation: grow .8s 1.5s cubic-bezier(.2,.7,.2,1) both; }
+
+/* ---------- S2: website form ---------- */
+#s2 .pan { animation: pan2 2.6s 1.0s cubic-bezier(.45,.05,.35,1) both; }
+@keyframes pan2 { from { transform: translateY(0); } to { transform: translateY(-680px); } }
+#s2 .filled { opacity: 0; animation: fadeIn .5s 1.5s both; }
+#s2 .done { opacity: 0; background: #F8F5F0; height: 998px; animation: fadeIn .5s 3.75s both; }
+#s2 .done img { margin-top: 4px; }
+#s2 .tap { position: absolute; left: 244px; top: 852px; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; background: rgba(171,122,55,.45); opacity: 0; z-index: 15; animation: tap .6s 3.3s ease-out both; }
+@keyframes tap { 0% { opacity: 0; transform: scale(.4); } 30% { opacity: 1; } 100% { opacity: 0; transform: scale(2.4); } }
+
+/* ---------- S3: inbox + email ---------- */
+.inbox { position: absolute; inset: 0; background: #fff; padding: 72px 26px 0; }
+.inbox .t { font-family: Jost; font-weight: 500; font-size: 34px; color: var(--charcoal); }
+.inbox .search { margin-top: 18px; height: 52px; border-radius: 26px; background: #F1EEEA; }
+.row { display: flex; gap: 16px; padding: 22px 6px; border-bottom: 1px solid #EEE9E2; align-items: flex-start; }
+.av { flex: none; width: 58px; height: 58px; border-radius: 50%; background: var(--ivory); border: 1.5px solid rgba(171,122,55,.5); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.av img { width: 52px; }
+.row .body { flex: 1; min-width: 0; }
+.row .top { display: flex; justify-content: space-between; align-items: baseline; }
+.row .from { font-family: Jost; font-weight: 500; font-size: 25px; color: var(--charcoal); }
+.row .time { font-family: Jost; font-size: 19px; color: var(--gold); font-weight: 500; }
+.row .subj { font-family: Jost; font-weight: 500; font-size: 21px; color: var(--charcoal); margin-top: 4px; }
+.row .prev { font-family: Jost; font-weight: 300; font-size: 19px; color: #6f6a64; margin-top: 3px; line-height: 1.35; }
+.row.hl { background: #FBF6EE; border-radius: 18px; border-bottom: none; position: relative; animation: rowIn .6s 1.0s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes rowIn { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: none; } }
+.row.hl::before { content: ""; position: absolute; left: -10px; top: 46px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); }
+.row.sk .av { background: #F1EEEA; border: none; }
+.bar { height: 16px; border-radius: 8px; background: #F1EEEA; margin-top: 10px; }
+#s3 .tap { position: absolute; left: 244px; top: 250px; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; background: rgba(171,122,55,.45); opacity: 0; z-index: 15; animation: tap .6s 2.0s ease-out both; }
+.mail { position: absolute; inset: 0; background: #F2EDE5; transform: translateX(100%); animation: slideIn .5s 2.35s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes slideIn { from { transform: translateX(100%); } to { transform: none; } }
+.mail .hdr { position: absolute; left: 0; right: 0; top: 0; height: 196px; background: #fff; padding: 66px 24px 0; z-index: 5; border-bottom: 1px solid #EEE9E2; }
+.mail .back { font-family: Jost; font-size: 20px; color: var(--gold); font-weight: 500; }
+.mail .s { font-family: Jost; font-weight: 500; font-size: 24px; color: var(--charcoal); margin-top: 10px; }
+.mail .f { font-family: Jost; font-size: 18px; color: #6f6a64; margin-top: 6px; }
+.mail .f b { font-weight: 500; color: var(--charcoal); }
+.mail .scroll { position: absolute; left: 0; top: 196px; width: 488px; animation: pan3 2.6s 3.3s cubic-bezier(.45,.05,.35,1) both; }
+@keyframes pan3 { from { transform: translateY(0); } to { transform: translateY(-760px); } }
+.mail .scroll img { display: block; width: 488px; }
+
+/* ---------- S4: can't find it ---------- */
+#s4 .eyebrow { position: absolute; top: 450px; left: 0; right: 0; text-align: center; animation: fadeIn .6s .1s both; }
+#s4 .h { top: 515px; font-family: Cormorant; font-weight: 500; font-size: 96px; line-height: 1.05; color: var(--mocha); animation: fadeUp .8s .2s cubic-bezier(.2,.7,.2,1) both; }
+#s4 .list { position: absolute; left: 140px; right: 140px; top: 790px; }
+#s4 .rowc { display: flex; align-items: center; gap: 40px; min-height: 150px; border-bottom: 1.5px solid rgba(171,122,55,.28); }
+#s4 .rowc:last-child { border-bottom: none; }
+#s4 .rowc:nth-child(1) { animation: fadeUp .7s .7s cubic-bezier(.2,.7,.2,1) both; }
+#s4 .rowc:nth-child(2) { animation: fadeUp .7s 1.05s cubic-bezier(.2,.7,.2,1) both; }
+#s4 .rowc:nth-child(3) { animation: fadeUp .7s 1.4s cubic-bezier(.2,.7,.2,1) both; }
+#s4 .n { flex: none; width: 76px; height: 76px; border-radius: 50%; border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; font-family: Cormorant; font-weight: 500; font-size: 46px; color: var(--gold); }
+#s4 .t { font-family: Jost; font-weight: 400; font-size: 44px; line-height: 1.25; color: var(--charcoal); }
+#s4 .t small { display: block; font-size: 30px; color: var(--gold); font-weight: 500; letter-spacing: .02em; margin-top: 4px; }
+#s4 .t small em { font-family: Cormorant; font-style: italic; font-weight: 500; font-size: 38px; letter-spacing: 0; color: var(--taupe); }
+
+/* ---------- S5: CTA ---------- */
+#s5 .logo { position: absolute; left: 340px; top: 300px; width: 400px; animation: markIn 1.1s cubic-bezier(.2,.7,.2,1) both; }
+#s5 .eb { top: 880px; animation: fadeIn .6s .6s both; }
+#s5 .date { top: 940px; font-family: Cormorant; font-weight: 500; font-size: 104px; color: var(--mocha); line-height: 1; animation: fadeUp .8s .75s cubic-bezier(.2,.7,.2,1) both; }
+#s5 .it { top: 1075px; font-family: Cormorant; font-style: italic; font-size: 56px; line-height: 1.2; color: var(--gold); animation: fadeIn .7s 1.1s both; }
+#s5 .r { top: 1245px; animation: fadeIn .6s 1.4s both; }
+#s5 .r .rule { animation: grow .8s 1.4s cubic-bezier(.2,.7,.2,1) both; }
+#s5 .join { top: 1285px; font-family: Jost; font-weight: 400; font-size: 34px; letter-spacing: .04em; color: var(--charcoal); line-height: 1.5; animation: fadeIn .7s 1.6s both; }
+#s5 .join b { font-weight: 500; color: var(--mocha); }
+</style>
+</head>
+<body>
+<div class="silk"></div>
+<svg class="deco" id="bbTL" style="left:-20px;top:-30px" width="420" height="440"></svg>
+<svg class="deco" id="bbBR" style="right:-30px;bottom:-20px;transform:rotate(180deg)" width="440" height="460"></svg>
+<div class="masthead">
+  <svg class="leaf" viewBox="0 0 46 40" fill="none" stroke="#AB7A37" stroke-width="1.6" stroke-linecap="round"><path d="M23 38V8"/><path d="M23 8c-6 4-8 10-6 16 4-2 7-7 6-16z"/><path d="M23 8c6 4 8 10 6 16-4-2-7-7-6-16z"/><path d="M23 30c-8-1-13-6-14-12 6 0 11 4 14 12zM23 30c8-1 13-6 14-12-6 0-11 4-14 12z"/></svg>
+  <div class="word">HANAN</div>
+</div>
+<div class="footer"><i></i>TIMELESS MODESTY<i></i></div>
+
+<!-- S1 -->
+<div class="scene" id="s1" data-dur="3.6">
+  <div class="wrap">
+    <svg class="env" viewBox="0 0 300 220" fill="none" stroke="#AB7A37" stroke-width="3.5" stroke-linejoin="round">
+      <rect x="10" y="30" width="280" height="180" rx="10"/>
+      <path d="M12 38 L150 140 L288 38"/>
+      <path d="M12 206 L118 116 M288 206 L182 116" stroke-width="2.5" opacity=".7"/>
+      <path d="M150 4 l7 7 -7 7 -7 -7z" fill="#AB7A37" stroke="none"/>
+    </svg>
+    <div class="center eyebrow q">Joined the HANAN waitlist?</div>
+    <div class="center big">Now check<br>your inbox</div>
+    <div class="center it">an email from us is waiting for you</div>
+    <div class="center r"><div class="rule"></div></div>
+  </div>
+</div>
+
+<!-- S2 -->
+<div class="scene step" id="s2" data-dur="6.0">
+  <div class="wrap">
+    <div class="eyebrow">Step one</div>
+    <div class="center h">You joined on our website</div>
+    <div class="center sub">hanantmodesty.co.uk</div>
+    <div class="phone"><div class="screen">
+      <div class="notch"></div>
+      <div class="layer pan">
+        <img src="shots/form_empty.jpg">
+        <img class="filled" src="shots/form_filled.jpg" style="position:absolute;left:0;top:0">
+      </div>
+      <div class="tap"></div>
+      <div class="layer done"><img src="shots/form_done.jpg"></div>
+    </div></div>
+  </div>
+</div>
+
+<!-- S3 -->
+<div class="scene step" id="s3" data-dur="6.6">
+  <div class="wrap">
+    <div class="eyebrow">Step two</div>
+    <div class="center h">We sent a welcome email</div>
+    <div class="center sub">from hello@hanantmodesty.co.uk</div>
+    <div class="phone"><div class="screen">
+      <div class="notch"></div>
+      <div class="inbox">
+        <div class="t">Inbox</div>
+        <div class="search"></div>
+        <div class="row hl">
+          <div class="av"><img src="../../brand/logo-mark-transparent.png"></div>
+          <div class="body">
+            <div class="top"><span class="from">HANAN</span><span class="time">now</span></div>
+            <div class="subj">You've joined the waitlist!</div>
+            <div class="prev">Thank you for joining the waitlist. Here's what happens next.</div>
+          </div>
+        </div>
+        <div class="row sk"><div class="av"></div><div class="body"><div class="bar" style="width:45%"></div><div class="bar" style="width:85%"></div><div class="bar" style="width:70%"></div></div></div>
+        <div class="row sk"><div class="av"></div><div class="body"><div class="bar" style="width:35%"></div><div class="bar" style="width:80%"></div><div class="bar" style="width:60%"></div></div></div>
+        <div class="row sk"><div class="av"></div><div class="body"><div class="bar" style="width:50%"></div><div class="bar" style="width:75%"></div><div class="bar" style="width:65%"></div></div></div>
+        <div class="row sk"><div class="av"></div><div class="body"><div class="bar" style="width:40%"></div><div class="bar" style="width:90%"></div><div class="bar" style="width:55%"></div></div></div>
+      </div>
+      <div class="tap"></div>
+      <div class="mail">
+        <div class="hdr">
+          <div class="back">‹ Inbox</div>
+          <div class="s">You've joined the waitlist!</div>
+          <div class="f"><b>HANAN</b> &lt;hello@hanantmodesty.co.uk&gt;</div>
+        </div>
+        <div class="scroll"><img src="shots/email_full.jpg"></div>
+      </div>
+    </div></div>
+  </div>
+</div>
+
+<!-- S4 -->
+<div class="scene" id="s4" data-dur="4.8">
+  <div class="wrap">
+    <div class="eyebrow">Can't find it?</div>
+    <div class="center h">Don't miss<br>our emails</div>
+    <div class="list">
+      <div class="rowc"><div class="n">1</div><div class="t">Check Promotions, Spam or Junk<small><em>it may be hiding there</em></small></div></div>
+      <div class="rowc"><div class="n">2</div><div class="t">Move it to your main inbox<small><em>so the next one lands safely</em></small></div></div>
+      <div class="rowc"><div class="n">3</div><div class="t">Add us to your contacts<small>hello@hanantmodesty.co.uk</small></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- S5 -->
+<div class="scene" id="s5" data-dur="4.4" data-noout="1">
+  <div class="wrap">
+    <img class="logo" src="../../brand/logo-calligraphy-transparent.png">
+    <div class="center eyebrow eb">VIP early access</div>
+    <div class="center date">Friday 4 December</div>
+    <div class="center it">The collection drops this Friday, inshaAllah.<br>Your email arrives first.</div>
+    <div class="center r"><div class="rule"></div></div>
+    <div class="center join">Not on the list yet?<br><b>Sign up at the link in bio</b></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  function sprig(svg, ox, oy, len, ang, depth){
+    const ns='http://www.w3.org/2000/svg';
+    const ex = ox + Math.cos(ang)*len, ey = oy + Math.sin(ang)*len;
+    const cx = ox + Math.cos(ang+0.25)*len*0.5, cy = oy + Math.sin(ang+0.25)*len*0.5;
+    const p=document.createElementNS(ns,'path');
+    p.setAttribute('d',`M${ox} ${oy} Q${cx} ${cy} ${ex} ${ey}`);
+    p.setAttribute('stroke', depth>1 ? '#A9A58C' : '#B9B49C'); p.setAttribute('stroke-width', depth>1?2.2:1.3);
+    p.setAttribute('fill','none'); p.setAttribute('opacity','.85'); svg.appendChild(p);
+    if (depth>0){ const n = depth>1?4:3; for(let i=0;i<n;i++){ sprig(svg, ex, ey, len*(0.45+rnd()*0.25), ang+(rnd()-0.5)*1.5, depth-1); } }
+    else { for(let k=0;k<4;k++){ const c=document.createElementNS(ns,'circle'); const r=3.2+rnd()*3.2;
+      c.setAttribute('cx', ex+(rnd()-0.5)*9); c.setAttribute('cy', ey+(rnd()-0.5)*9); c.setAttribute('r', r);
+      c.setAttribute('fill', rnd()>0.3 ? '#FFFDF8' : '#F3EBDD'); c.setAttribute('stroke','rgba(160,140,110,.35)'); c.setAttribute('stroke-width','0.8'); svg.appendChild(c); } }
+  }
+  const tl=document.getElementById('bbTL'); sprig(tl, 10, 20, 150, 0.75, 2); sprig(tl, 0, 90, 130, 0.35, 2); sprig(tl, 60, 0, 120, 1.15, 2); sprig(tl, 20, 40, 175, 0.55, 2); sprig(tl, 30, 10, 140, 0.95, 2);
+  const br=document.getElementById('bbBR'); seed=21; sprig(br, 10, 20, 160, 0.7, 2); sprig(br, 0, 100, 130, 0.3, 2); sprig(br, 70, 0, 125, 1.2, 2); sprig(br, 20, 40, 180, 0.5, 2); sprig(br, 30, 10, 145, 0.95, 2);
+})();
+window.setup = (id) => {
+  const s = document.getElementById(id);
+  s.classList.add('on');
+  const dur = parseFloat(s.dataset.dur);
+  const w = s.querySelector('.wrap');
+  if (!s.dataset.noout) w.style.animation = `fadeOut .4s ease-in ${dur - 0.45}s both`;
+  return dur;
+};
+window.setT = (t) => { document.getAnimations().forEach(a => { a.pause(); a.currentTime = t * 1000; }); };
+</script>
+</body>
+</html>
