@@ -1,0 +1,602 @@
+{
+  "products": [
+    {
+      "title": "Riwa — Mushroom Taupe",
+      "line": "Riwa",
+      "colour": "Mushroom Taupe",
+      "handle": "riwa-mushroom-taupe",
+      "collection": "everyday",
+      "shop_url": "https://hanantmodesty.co.uk/products/riwa-mushroom-taupe",
+      "images": [
+        {
+          "file": "products/everyday/riwa-mushroom-taupe/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/everyday/riwa-mushroom-taupe/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-mushroom-taupe/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-mushroom-taupe/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-mushroom-taupe/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-mushroom-taupe/06.jpg",
+          "width": 967,
+          "height": 1290,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-mushroom-taupe/07.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Riwa — Sage Mist",
+      "line": "Riwa",
+      "colour": "Sage Mist",
+      "handle": "riwa-sage-mist",
+      "collection": "everyday",
+      "shop_url": "https://hanantmodesty.co.uk/products/riwa-sage-mist",
+      "images": [
+        {
+          "file": "products/everyday/riwa-sage-mist/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/everyday/riwa-sage-mist/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-sage-mist/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-sage-mist/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-sage-mist/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-sage-mist/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Riwa — Dusty Blue",
+      "line": "Riwa",
+      "colour": "Dusty Blue",
+      "handle": "riwa-dusty-blue",
+      "collection": "everyday",
+      "shop_url": "https://hanantmodesty.co.uk/products/riwa-dusty-blue",
+      "images": [
+        {
+          "file": "products/everyday/riwa-dusty-blue/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/everyday/riwa-dusty-blue/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-dusty-blue/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-dusty-blue/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-dusty-blue/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-dusty-blue/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-dusty-blue/07.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-dusty-blue/08.jpg",
+          "width": 1003,
+          "height": 1338,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Riwa — Stone Grey",
+      "line": "Riwa",
+      "colour": "Stone Grey",
+      "handle": "riwa-stone-grey",
+      "collection": "everyday",
+      "shop_url": "https://hanantmodesty.co.uk/products/riwa-stone-grey",
+      "images": [
+        {
+          "file": "products/everyday/riwa-stone-grey/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/everyday/riwa-stone-grey/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-stone-grey/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-stone-grey/04.jpg",
+          "width": 983,
+          "height": 1253,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-stone-grey/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/riwa-stone-grey/06.jpg",
+          "width": 1085,
+          "height": 1449,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Raya — Pearl Frost",
+      "line": "Raya",
+      "colour": "Pearl Frost",
+      "handle": "raya-pearl-frost",
+      "collection": "everyday",
+      "shop_url": "https://hanantmodesty.co.uk/products/raya-pearl-frost",
+      "images": [
+        {
+          "file": "products/everyday/raya-pearl-frost/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/everyday/raya-pearl-frost/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-pearl-frost/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-pearl-frost/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-pearl-frost/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-pearl-frost/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Raya — Onyx Weave",
+      "line": "Raya",
+      "colour": "Onyx Weave",
+      "handle": "raya-onyx-weave",
+      "collection": "everyday",
+      "shop_url": "https://hanantmodesty.co.uk/products/raya-onyx-weave",
+      "images": [
+        {
+          "file": "products/everyday/raya-onyx-weave/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/everyday/raya-onyx-weave/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-onyx-weave/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-onyx-weave/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-onyx-weave/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-onyx-weave/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Raya — Ivory Bouclé",
+      "line": "Raya",
+      "colour": "Ivory Bouclé",
+      "handle": "raya-ivory-boucle",
+      "collection": "everyday",
+      "shop_url": "https://hanantmodesty.co.uk/products/raya-ivory-boucle",
+      "images": [
+        {
+          "file": "products/everyday/raya-ivory-boucle/01.jpg",
+          "width": 1290,
+          "height": 1704,
+          "main_photo": true
+        },
+        {
+          "file": "products/everyday/raya-ivory-boucle/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-ivory-boucle/03.jpg",
+          "width": 1290,
+          "height": 1511,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-ivory-boucle/04.jpg",
+          "width": 976,
+          "height": 1254,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-ivory-boucle/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-ivory-boucle/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Raya — Sapphire Noir",
+      "line": "Raya",
+      "colour": "Sapphire Noir",
+      "handle": "raya-sapphire-noir",
+      "collection": "everyday",
+      "shop_url": "https://hanantmodesty.co.uk/products/raya-sapphire-noir",
+      "images": [
+        {
+          "file": "products/everyday/raya-sapphire-noir/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/everyday/raya-sapphire-noir/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-sapphire-noir/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-sapphire-noir/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-sapphire-noir/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/everyday/raya-sapphire-noir/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Jouri — Layl",
+      "line": "Jouri",
+      "colour": "Layl",
+      "handle": "jouri-layl",
+      "collection": "occasion",
+      "shop_url": "https://hanantmodesty.co.uk/products/jouri-layl",
+      "images": [
+        {
+          "file": "products/occasion/jouri-layl/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/occasion/jouri-layl/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-layl/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-layl/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-layl/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-layl/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Jouri — Lulwa",
+      "line": "Jouri",
+      "colour": "Lulwa",
+      "handle": "jouri-lulwa",
+      "collection": "occasion",
+      "shop_url": "https://hanantmodesty.co.uk/products/jouri-lulwa",
+      "images": [
+        {
+          "file": "products/occasion/jouri-lulwa/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/occasion/jouri-lulwa/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-lulwa/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-lulwa/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-lulwa/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-lulwa/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Jouri — Qahwa",
+      "line": "Jouri",
+      "colour": "Qahwa",
+      "handle": "jouri-qahwa",
+      "collection": "occasion",
+      "shop_url": "https://hanantmodesty.co.uk/products/jouri-qahwa",
+      "images": [
+        {
+          "file": "products/occasion/jouri-qahwa/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/occasion/jouri-qahwa/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-qahwa/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-qahwa/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-qahwa/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-qahwa/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-qahwa/07.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "Jouri — Ruman",
+      "line": "Jouri",
+      "colour": "Ruman",
+      "handle": "jouri-ruman",
+      "collection": "occasion",
+      "shop_url": "https://hanantmodesty.co.uk/products/jouri-ruman",
+      "images": [
+        {
+          "file": "products/occasion/jouri-ruman/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        },
+        {
+          "file": "products/occasion/jouri-ruman/02.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-ruman/03.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-ruman/04.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-ruman/05.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-ruman/06.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        },
+        {
+          "file": "products/occasion/jouri-ruman/07.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": false
+        }
+      ]
+    },
+    {
+      "title": "HANAN gift card",
+      "line": "HANAN gift card",
+      "colour": "",
+      "handle": "hanan-gift-card",
+      "collection": "gift-card",
+      "shop_url": "https://hanantmodesty.co.uk/products/hanan-gift-card",
+      "images": [
+        {
+          "file": "products/gift-card/hanan-gift-card/01.jpg",
+          "width": 1086,
+          "height": 1448,
+          "main_photo": true
+        }
+      ]
+    }
+  ]
+}
